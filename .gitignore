@@ -1,0 +1,57 @@
+# Local shop data and credentials
+*.[dD][aA][tT]
+.env
+.env.*
+*.pem
+*.key
+
+# C++ build products
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app/
+*.pch
+*.gch
+*.pdb
+*.ilk
+*.dSYM/
+*.d
+*.exp
+*.class
+
+# Build directories and CMake cache
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Local editor settings and temporary files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.log
+*~
+.DS_Store
+Thumbs.db
